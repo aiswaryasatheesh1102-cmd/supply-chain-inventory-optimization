@@ -1,0 +1,14 @@
+supplier_id,supplier_name,region,quoted_lead_days,order_cost_inr
+S01,Regional Agro Mills,Domestic,5,900
+S02,National Grain Traders,Domestic,8,1400
+S03,Gujarat Oil & Foods,Domestic,7,1200
+S04,FreshPack Foods,Domestic,6,1000
+S05,Southern Foods Co-op,Domestic,11,1300
+S06,AquaBev Distributors,Domestic,4,800
+S07,CoolDrink Imports,Import,17,3500
+S08,CrunchTime Snacks,Domestic,5,900
+S09,Metro Snack Wholesalers,Domestic,8,1100
+S10,BeautyCo India,Domestic,10,1800
+S11,GlobalCare Imports,Import,24,4200
+S12,HomeEssentials Ltd,Domestic,12,1600
+S13,CleanPro Manufacturing,Domestic,6,1100
